@@ -1,0 +1,15 @@
+{
+    "id": "france_travail:203KMYB",
+    "title": "DevOps SRE - Kubernetes (Alternance) (H/F)",
+    "company": "WHISPEAK",
+    "location": "59 - LILLE",
+    "field": "devops",
+    "contract_type": "cdd - 24 mois",
+    "description": "> Finalité du poste\nContribuer au maintien en conditions opérationnelles, à l'automatisation et à l'évolution des solutions Whispeak sur Kubernetes, du développement jusqu'à la production.\n\n> Activités et responsabilités\nSous la supervision de l'équipe DevOps / SRE :\n    - Exploitation des clusters Kubernetes (déploiement, configuration, supervision)\n    - Gestion des services conteneurisés (Docker)\n    - Amélioration et maintenance des pipelines CI/CD\n    - Monitoring, alerting et analyse d'incidents\n    - Mise en œuvre des outils d'observabilité (logs, métriques, traces)\n    - Infrastructure as Code et standardisation des déploiements\n    - Gestion des services cloud : stockage objet (S3), réseaux (VPC, load balancing), sécurité\n    - Documentation technique (procédures, architectures, bonnes pratiques)\n    - Collaboration avec les équipes de développement pour faciliter les mises en production\n\n> Environnement technique\n    - Conteneurisation : Docker, Kubernetes (cloud provider)\n    - Cloud & réseau : VPC, subnets, load balancers, security groups\n    - Stockage cloud : S3, buckets, politiques IAM\n    - CI/CD : GitLab CI, Bazel, Argo CD\n    - Messaging : RabbitMQ, Pulsar\n    - Bases de données : PostgreSQL, Couchbase\n    - Observabilité : Prometheus, Grafana, ELK, Jaeger\n    - Applicatif : microservices (TypeScript, C++, Python)\n    - Sécurité : Sysdig / Contexte ISO 27001\n\n> Compétences requises\n>> Techniques\n    - Bases solides en Docker et Kubernetes\n    - Connaissance d'un provider cloud et des concepts associés\n    - Notions de stockage et réseaux cloud (S3, VPC, load balancing)\n    - Connaissances Linux et bases de données (SQL/NoSQL)\n    - Sensibilité aux problématiques de supervision et sécurité\n\n>> Appréciées\n    - Scripting (Bash, Python)\n    - Notions de CI/CD\n    - Intérêt pour les architectures cloud-native\n\n>> Comportementales\n    - Rigueur et organisation\n    - Capacité d'analyse et de prise de recul\n    - Capacité d'apprentissage et de montée en compétences\n    - Aptitude à documenter et structurer ses travaux\n    - Travail en équipe pluridisciplinaire\n    - Respect des procédures et exigences de sécurité\n\n> Profil\n    - Formation Bac+4 / Bac+5 en cours (informatique, cloud, DevOps ou équivalent)\n    - Capacité à évoluer dans un environnement technique exigeant\n    - Anglais technique : lecture et compréhension\n",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/203KMYB",
+    "posted_date": "2026-01-30",
+    "deadline": null,
+    "source": "france_travail",
+    "salary": "Mensuel de 784.0 Euros à 1823.0 Euros sur 12.0 mois",
+    "duration": null
+},
